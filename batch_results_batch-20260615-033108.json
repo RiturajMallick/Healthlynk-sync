@@ -1,0 +1,69 @@
+{
+  "run_id": "batch-20260615-033108",
+  "completed_at": "2026-06-15T03:31:08.341178+00:00",
+  "statistics": {
+    "total": 3,
+    "no_change": 0,
+    "auto_update": 0,
+    "secondary_verify": 0,
+    "human_review": 3,
+    "errors": 0,
+    "total_cost_usd": 0.0
+  },
+  "results": [
+    {
+      "provider_id": "HL_001",
+      "npi": "1992703548",
+      "run_id": "batch-20260615-033108",
+      "change_detected": false,
+      "overall_confidence": 0.0,
+      "recommended_action": "human_review",
+      "review_priority": "CRITICAL",
+      "reason": "NPI 1992703548 not found in NPPES. Provider may be deactivated.",
+      "changes": [],
+      "pipeline_stages_run": [
+        "staleness_triage",
+        "nppes_lookup"
+      ],
+      "api_cost_usd": 0.0,
+      "processing_time_ms": 77,
+      "audit_log_id": "audit-1bb2b250-20260615"
+    },
+    {
+      "provider_id": "HL_002",
+      "npi": "1679576722",
+      "run_id": "batch-20260615-033108",
+      "change_detected": false,
+      "overall_confidence": 0.0,
+      "recommended_action": "human_review",
+      "review_priority": "CRITICAL",
+      "reason": "NPI 1679576722 not found in NPPES. Provider may be deactivated.",
+      "changes": [],
+      "pipeline_stages_run": [
+        "staleness_triage",
+        "nppes_lookup"
+      ],
+      "api_cost_usd": 0.0,
+      "processing_time_ms": 41,
+      "audit_log_id": "audit-8db33620-20260615"
+    },
+    {
+      "provider_id": "HL_003",
+      "npi": "1245319599",
+      "run_id": "batch-20260615-033108",
+      "change_detected": false,
+      "overall_confidence": 0.0,
+      "recommended_action": "human_review",
+      "review_priority": "CRITICAL",
+      "reason": "NPI 1245319599 not found in NPPES. Provider may be deactivated.",
+      "changes": [],
+      "pipeline_stages_run": [
+        "staleness_triage",
+        "nppes_lookup"
+      ],
+      "api_cost_usd": 0.0,
+      "processing_time_ms": 28,
+      "audit_log_id": "audit-7018e98b-20260615"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "run_id": "demo-20260615-033108",
+  "results": [
+    {
+      "provider_id": "HL_001",
+      "npi": "1992703548",
+      "run_id": "demo-20260615-033108",
+      "change_detected": true,
+      "days_since_verification": 1018,
+      "changes": [
+        {
+          "field": "address",
+          "old_value": "100 Main St, Naples, FL 34102",
+          "new_value": "250 HEALTH PARK DR STE 100, FORT MYERS, FL 33908",
+          "old_normalized": "100 MAIN ST, NAPLES, FL 34102",
+          "new_normalized": "250 HEALTH PARK DR STE 100, FORT MYERS, FL 33908",
+          "similarity_score": 0.4416,
+          "field_confidence": 0.7,
+          "source_agreement": "SINGLE",
+          "supporting_sources": [
+            "NPPES"
+          ],
+          "nppes_last_updated": "2026-05-01"
+        },
+        {
+          "field": "phone",
+          "old_value": "239-555-1234",
+          "new_value": "2395559000",
+          "old_normalized": "+12395551234",
+          "new_normalized": "+12395559000",
+          "similarity_score": 0.0,
+          "field_confidence": 0.7,
+          "source_agreement": "SINGLE",
+          "supporting_sources": [
+            "NPPES"
+          ],
+          "nppes_last_updated": "2026-05-01"
+        }
+      ],
+      "unchanged_fields": [
+        {
+          "field": "specialty",
+          "value": "Cardiology",
+          "confirmed": true
+        },
+        {
+          "field": "practice_name",
+          "value": "ABC Heart Group",
+          "confirmed": true
+        },
+        {
+          "field": "active_status",
+          "value": "Active",
+          "confirmed": true
+        }
+      ],
+      "field_confidence_scores": {
+        "address": 0.7,
+        "phone": 0.7,
+        "specialty": 1.0,
+        "practice_name": 1.0,
+        "active_status": 1.0
+      },
+      "overall_confidence": 0.835,
+      "recommended_action": "secondary_verify",
+      "review_priority": "MEDIUM",
+      "reason": "Mid confidence (0.83). Secondary web verification recommended.",
+      "nppes_provider_name": "JOHN SMITH, MD",
+      "nppes_last_updated": "2026-05-01",
+      "pipeline_stages_run": [
+        "staleness_triage",
+        "nppes_lookup_mock",
+        "normalization",
+        "field_comparison",
+        "confidence_scoring",
+        "decision_routing",
+        "audit_log"
+      ],
+      "api_cost_usd": 0.0,
+      "processing_time_ms": 4,
+      "demo_mode": true,
+      "audit_log_id": "audit-c6b632d2-20260615"
+    },
+    {
+      "provider_id": "HL_002",
+      "npi": "1679576722",
+      "run_id": "demo-20260615-033108",
+      "change_detected": false,
+      "days_since_verification": 882,
+      "changes": [],
+      "unchanged_fields": [
+        {
+          "field": "address",
+          "value": "500 Oak Ave, Tampa, FL 33601",
+          "confirmed": true
+        },
+        {
+          "field": "phone",
+          "value": "813-555-9900",
+          "confirmed": true
+        },
+        {
+          "field": "specialty",
+          "value": "Family Medicine",
+          "confirmed": true
+        },
+        {
+          "field": "practice_name",
+          "value": "Sunrise Medical",
+          "confirmed": true
+        },
+        {
+          "field": "active_status",
+          "value": "Active",
+          "confirmed": true
+        }
+      ],
+      "field_confidence_scores": {
+        "address": 1.0,
+        "phone": 1.0,
+        "specialty": 1.0,
+        "practice_name": 1.0,
+        "active_status": 1.0
+      },
+      "overall_confidence": 1.0,
+      "recommended_action": "no_change",
+      "review_priority": "LOW",
+      "reason": "All fields confirmed accurate against NPPES registry.",
+      "nppes_provider_name": "SARAH JOHNSON, DO",
+      "nppes_last_updated": "2026-03-12",
+      "pipeline_stages_run": [
+        "staleness_triage",
+        "nppes_lookup_mock",
+        "normalization",
+        "field_comparison",
+        "confidence_scoring",
+        "decision_routing",
+        "audit_log"
+      ],
+      "api_cost_usd": 0.0,
+      "processing_time_ms": 0,
+      "demo_mode": true,
+      "audit_log_id": "audit-ed9e7fe8-20260615"
+    },
+    {
+      "provider_id": "HL_003",
+      "npi": "1245319599",
+      "run_id": "demo-20260615-033108",
+      "change_detected": true,
+      "days_since_verification": 1466,
+      "changes": [
+        {
+          "field": "address",
+          "old_value": "200 Bay Blvd, St Petersburg, FL 33701",
+          "new_value": "200 BAY BLVD FL 3, SAINT PETERSBURG, FL 33701",
+          "old_normalized": "200 BAY BLVD, ST PETERSBURG, FL 33701",
+          "new_normalized": "200 BAY BLVD FL 3, SAINT PETERSBURG, FL 33701",
+          "similarity_score": 0.9024,
+          "field_confidence": 0.7,
+          "source_agreement": "SINGLE",
+          "supporting_sources": [
+            "NPPES"
+          ],
+          "nppes_last_updated": "2025-11-20"
+        },
+        {
+          "field": "phone",
+          "old_value": "727-555-4400",
+          "new_value": "7275558822",
+          "old_normalized": "+17275554400",
+          "new_normalized": "+17275558822",
+          "similarity_score": 0.0,
+          "field_confidence": 0.7,
+          "source_agreement": "SINGLE",
+          "supporting_sources": [
+            "NPPES"
+          ],
+          "nppes_last_updated": "2025-11-20"
+        }
+      ],
+      "unchanged_fields": [
+        {
+          "field": "specialty",
+          "value": "Internal Medicine",
+          "confirmed": true
+        },
+        {
+          "field": "practice_name",
+          "value": "Bay Medical Center",
+          "confirmed": true
+        },
+        {
+          "field": "active_status",
+          "value": "Active",
+          "confirmed": true
+        }
+      ],
+      "field_confidence_scores": {
+        "address": 0.7,
+        "phone": 0.7,
+        "specialty": 1.0,
+        "practice_name": 1.0,
+        "active_status": 1.0
+      },
+      "overall_confidence": 0.835,
+      "recommended_action": "secondary_verify",
+      "review_priority": "MEDIUM",
+      "reason": "Mid confidence (0.83). Secondary web verification recommended.",
+      "nppes_provider_name": "MICHAEL CHEN, MD",
+      "nppes_last_updated": "2025-11-20",
+      "pipeline_stages_run": [
+        "staleness_triage",
+        "nppes_lookup_mock",
+        "normalization",
+        "field_comparison",
+        "confidence_scoring",
+        "decision_routing",
+        "audit_log"
+      ],
+      "api_cost_usd": 0.0,
+      "processing_time_ms": 0,
+      "demo_mode": true,
+      "audit_log_id": "audit-d499e5fe-20260615"
+    }
+  ]
+}
